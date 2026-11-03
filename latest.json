@@ -1,6 +1,6 @@
 {
-  "version": "1.9.0",
-  "date": "2026-11-02",
-  "notes": "Leads from Facebook/Instagram, WordPress-style editing of team plans, zones designed one by one (draw them on the plan), inner walls up to the roof, reflectances in Settings, typed coordinates, 3D per alternative. Install, then restart AgriLumo.",
-  "downloadUrl": "https://github.com/Emileakon/crawerlux-releases/releases/download/v1.9.0/AgriLumo-Setup-1.9.0.exe"
+  "version": "1.9.1",
+  "date": "2026-11-03",
+  "notes": "Leads: the six fields a lighting plan needs — what's missing is shown on the lead card and filled in there; Create plan fills the whole room; Email tab: ✓ I sent this email. Install, then restart AgriLumo.",
+  "downloadUrl": "https://github.com/Emileakon/crawerlux-releases/releases/download/v1.9.1/AgriLumo-Setup-1.9.1.exe"
 }
