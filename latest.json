@@ -1,6 +1,6 @@
 {
-  "version": "1.9.1",
-  "date": "2026-11-03",
-  "notes": "Leads: the six fields a lighting plan needs — what's missing is shown on the lead card and filled in there; Create plan fills the whole room; Email tab: ✓ I sent this email. Install, then restart AgriLumo.",
-  "downloadUrl": "https://github.com/Emileakon/crawerlux-releases/releases/download/v1.9.1/AgriLumo-Setup-1.9.1.exe"
+  "version": "1.9.3",
+  "date": "2026-12-14",
+  "notes": "No fixture over an obstacle; Laudermarke's lux table (+ pig barn, riding arena); Smart / Manual design with a grid builder; selection toolbox; new codes CR20LE4F / CR40LE4F / CR60LE6F and daily webshop prices; Meta v5 leads; KPI tab. Install, then restart AgriLumo.",
+  "downloadUrl": "https://github.com/Emileakon/crawerlux-releases/releases/download/v1.9.3/AgriLumo-Setup-1.9.3.exe"
 }
