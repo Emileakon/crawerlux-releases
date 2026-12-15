@@ -1,6 +1,6 @@
 {
-  "version": "1.9.3",
-  "date": "2026-12-14",
-  "notes": "No fixture over an obstacle; Laudermarke's lux table (+ pig barn, riding arena); Smart / Manual design with a grid builder; selection toolbox; new codes CR20LE4F / CR40LE4F / CR60LE6F and daily webshop prices; Meta v5 leads; KPI tab. Install, then restart AgriLumo.",
-  "downloadUrl": "https://github.com/Emileakon/crawerlux-releases/releases/download/v1.9.3/AgriLumo-Setup-1.9.3.exe"
+  "version": "1.9.5",
+  "date": "2026-12-15",
+  "notes": "KPI tab: 'Own figures only' access level; updates now come from Laudermarke's own release channel. Install, then restart AgriLumo.",
+  "downloadUrl": "https://github.com/Emileakon/crawerlux-releases/releases/download/v1.9.5/AgriLumo-Setup-1.9.5.exe"
 }
